@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "kutum-logo",
+      "description": "The official logo for Kutum.",
+      "imageUrl": "https://emigsvdnczwnwdivhpia.supabase.co/storage/v1/object/public/family/kutum%20logo%20no%20bg.png",
+      "imageHint": "logo brand"
+    },
+    {
+      "id": "kutum-family",
+      "description": "An illustration of a modern Indian family.",
+      "imageUrl": "https://emigsvdnczwnwdivhpia.supabase.co/storage/v1/object/public/family/kutm-fam-logorm.png",
+      "imageHint": "family illustration"
+    },
+    {
+      "id": "kutum-mockup",
+      "description": "A hand holding a phone displaying the Kutum app.",
+      "imageUrl": "https://emigsvdnczwnwdivhpia.supabase.co/storage/v1/object/public/family/middle.png",
+      "imageHint": "app hand"
+    },
+    {
+      "id": "kutum-app-collage",
+      "description": "A collage of the first four screens of the Kutum mobile app onboarding.",
+      "imageUrl": "https://emigsvdnczwnwdivhpia.supabase.co/storage/v1/object/public/family/1st%20pages.jpg",
+      "imageHint": "app collage"
+    }
+  ]
+}
