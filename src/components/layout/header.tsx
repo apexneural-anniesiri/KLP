@@ -33,15 +33,15 @@ export default function Header({ scrollY: initialScrollY }: { scrollY: number })
       )}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-14">
+        <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0">
             <Link href="/" className="flex items-center gap-2">
               {logo && (
                 <Image
                   src={logo.imageUrl}
                   alt={logo.description}
-                  width={80}
-                  height={80}
+                  width={100}
+                  height={100}
                   className="rounded-lg"
                   data-ai-hint={logo.imageHint}
                 />

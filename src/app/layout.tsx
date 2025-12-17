@@ -7,7 +7,7 @@ import { cn } from '@/lib/utils';
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
-  title: 'Kutum – Your Family Information OS',
+  title: 'Your Family Information OS',
   description:
     'A secure, intelligent companion that remembers what matters and nudges your family at the right time. Join the waitlist for early access.',
 };

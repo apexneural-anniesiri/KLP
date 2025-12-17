@@ -29,8 +29,6 @@ export default function HeroSection() {
           <div className="relative z-10 text-center md:text-left p-8 rounded-3xl bg-gradient-to-br from-black via-black to-primary/10">
             <ScrollReveal>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter text-white">
-                Kutum
-                <br />
                 <span className="text-gradient">
                   Your Family Information OS
                 </span>
