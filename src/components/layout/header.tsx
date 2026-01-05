@@ -53,6 +53,7 @@ export default function Header({ scrollY: initialScrollY }: { scrollY: number })
               <li><Link href="#features" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">Features</Link></li>
               <li><Link href="#security" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">Security</Link></li>
               <li><Link href="#how-it-works" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">How It Works</Link></li>
+              <li><Link href="#contact" className="text-sm font-medium text-gray-300 hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </nav>
         </div>
